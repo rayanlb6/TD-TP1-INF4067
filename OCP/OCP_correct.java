@@ -1,8 +1,9 @@
+public class OCP_correct{
 interface Shape{
 	double calculateArea();
 }
 
-class Rectangle implements Shape {
+static class Rectangle implements Shape {
 	private double width;
 	private double height;
 	public Rectangle(double width,double height){
@@ -13,10 +14,10 @@ class Rectangle implements Shape {
 	public double calculateArea(){
 		return width * height;
 	}
-	public void getWidth(){
+	public double getWidth(){
 		return width;
 	}
-	public void getHeight(){
+	public double getHeight(){
 		return height;
 	}
 }
@@ -29,7 +30,7 @@ class Circle implements Shape {
 	public double calculateArea(){
 		return Math.PI*radius*radius;
 	}
-	public void getRadius(){
+	public double getRadius(){
 		return radius;
 	}
 }
@@ -43,4 +44,5 @@ class AreaCalculator2 {
 public static void main(String[] args){
 	Shape shape = new Rectangle(4,3);
 	System.out.println("Area = '" + shape.calculateArea() +"'");
+}
 }

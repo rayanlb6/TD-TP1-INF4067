@@ -1,8 +1,9 @@
+public class LSP_correct{
 interface Shape{
 	int getArea();
 }
 
-class Rectangle implements Shape {
+static class Rectangle implements Shape {
 	private int width;
 	private int height;
 	public Rectangle(int width,int height){
@@ -14,7 +15,7 @@ class Rectangle implements Shape {
 		return width * height;
 	}
 }
-class Square implements Shape {
+static class Square implements Shape {
 	private int side;
 	public Square(int side){
 		this.side=side;
@@ -30,4 +31,4 @@ public static void main(String[] args){
 	Shape rectangle = new Rectangle(3,4);
 	System.out.println("Square Area : "+square.getArea());
 	System.out.println("Rectangle Area : "+rectangle.getArea());
-}
+}}

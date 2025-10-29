@@ -1,3 +1,4 @@
+public class ISP_correct{
 public interface Workable{
 	void work();
 }
@@ -5,7 +6,7 @@ public interface Eatable extends Workable{
 	void eat();
 }
 
-class HumanWorker implements Eatable{
+static class HumanWorker implements Eatable{
 
 	@Override
 	public void work(){
@@ -17,7 +18,7 @@ class HumanWorker implements Eatable{
 	}
 }
 
-class RobotWorker implements Workable{
+static class RobotWorker implements Workable{
 
 	@Override
 	public void work(){
@@ -31,4 +32,5 @@ public static void main(String[] args){
 	
 	RobotWorker robot = new RobotWorker();
 	robot.work();
+}
 }

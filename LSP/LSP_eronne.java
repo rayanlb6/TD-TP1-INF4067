@@ -1,4 +1,5 @@
-class Rectangle {
+public class LSP_eronne{
+static class Rectangle {
 	private int width;
 	private int height;
 	
@@ -12,15 +13,15 @@ class Rectangle {
 		this.height= height;
 	}
 }
-class Square extends Rectangle {
+static class Square extends Rectangle {
 	@Override
 	public void setWidth(int width){
 		super.setWidth(width);
-		super.setHeight(height);
+		super.setHeight(width);
 	}
 	@Override
 	public void setHeight(int height){
-		super.setWidth(width);
+		super.setWidth(height);
 		super.setHeight(height);
 	}
 }
@@ -31,9 +32,9 @@ public static void main(String[] args){
 	rectangle.setHeight(4);
 	System.out.println("Aire du Rectangle =" + rectangle.getArea());
 	
-	Rectangle rectangle1 = new Rectangle();
-	rectangle.setWidth(5);
-	rectangle.setHeight(4);
-	System.out.println("Aire du Rectangle =" + rectangle.getArea());
+	Rectangle rectangle1 = new Square();
+	rectangle1.setWidth(5);
+	rectangle1.setHeight(4);
+	System.out.println("Aire du Rectangle =" + rectangle1.getArea());
 	
-}
+}}

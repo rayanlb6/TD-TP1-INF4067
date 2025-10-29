@@ -1,10 +1,12 @@
-class MySQLDatabase{
+public class DIP_errone{
+
+static class MySQLDatabase{
 	public void save(String data){
 		System.out.println("Saving to MySQL: " + data);
 	}
 }
 
-public class OrderProcessor{
+public static class OrderProcessor{
 	private MySQLDatabase database;
 	public OrderProcessor(){
 		this.database = new MySQLDatabase();
@@ -16,4 +18,5 @@ public class OrderProcessor{
 public static void main(String[] args){
 	OrderProcessor order= new OrderProcessor();
 	order.processOrder("'Donnees a sauvegarder'");
+}
 }
